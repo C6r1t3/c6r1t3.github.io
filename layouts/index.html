@@ -25,6 +25,7 @@
                 <div class="post-card-meta">
                     <time datetime="{{ .Date }}">{{ .Date | time.Format ":date_medium" }}</time>
                     <span>{{ i18n "read_time" .ReadingTime | default (printf "%d min read" .ReadingTime) }}</span>
+                    {{ partial "view_count.html" . }}
                 </div>
                 {{ with .Summary }}<p class="home-post-summary">{{ . }}</p>{{ end }}
                 {{ with .Params.tags }}

@@ -152,3 +152,37 @@
         setExpanded(!dropdown.classList.contains("mobile-menu-expanded"));
     });
 })();
+
+(() => {
+    const counters = document.querySelectorAll("[data-view-counter]");
+    if (!counters.length) {
+        return;
+    }
+
+    counters.forEach((counter) => {
+        const endpoint = counter.dataset.viewEndpoint;
+        const path = counter.dataset.viewPath;
+        const number = counter.querySelector("[data-view-number]");
+        if (!endpoint || !path || !number) {
+            return;
+        }
+
+        const url = `${endpoint}/${encodeURIComponent(path)}`;
+        fetch(url, { credentials: "omit" })
+            .then((response) => {
+                if (!response.ok) {
+                    throw new Error(`View counter request failed: ${response.status}`);
+                }
+                return response.json();
+            })
+            .then((data) => {
+                if (!Number.isFinite(data.value)) {
+                    throw new Error("View counter returned an invalid value");
+                }
+                number.textContent = data.value.toLocaleString();
+            })
+            .catch((error) => {
+                console.error(error);
+            });
+    });
+})();

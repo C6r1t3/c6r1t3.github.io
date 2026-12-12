@@ -26,6 +26,10 @@ ShowPostNavLinks = true
 description = 'CTF writeups and security notes. Investigate. Analyze. Document.'
 comments = true
 
+[params.viewCounter]
+enabled = true
+endpoint = 'https://api.countapi.xyz/hit/c6r1t3-pages'
+
 [params.assets]
 favicon = 'icon.png'
 favicon16x16 = 'icon.png'

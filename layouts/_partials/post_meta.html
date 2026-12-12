@@ -28,6 +28,10 @@
     {{- $meta = $meta | append (printf "<span>%s</span>" (i18n "words" .WordCount | default (printf "%d words" .WordCount))) }}
 {{- end }}
 
+{{- with (partial "view_count.html" .) -}}
+    {{- $meta = $meta | append . -}}
+{{- end }}
+
 {{- if not (.Param "hideAuthor") -}}
     {{- with (partial "author.html" .) }}
         {{- $meta = $meta | append (printf "<span>%s</span>" .) }}

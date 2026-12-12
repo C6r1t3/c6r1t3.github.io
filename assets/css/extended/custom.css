@@ -814,6 +814,18 @@ a:hover {
     gap: .75rem;
 }
 
+.post-view-count {
+    align-items: center;
+    display: inline-flex;
+    gap: .25rem;
+}
+
+.post-view-count svg {
+    fill: currentColor;
+    height: 1em;
+    width: 1em;
+}
+
 .post-content img[src*="/images/h4ck.jpg"] {
     background: #fff;
     border: 1px solid var(--border);
