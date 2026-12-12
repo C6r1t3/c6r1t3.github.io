@@ -1,6 +1,6 @@
 +++
 date = '2026-11-05T06:02:59+07:00'
-draft = false
+draft = true
 title = 'Binary Digits'
 summary = 'Recover hidden image data from a binary digit file using CyberChef.'
 categories = ['Forensics']
