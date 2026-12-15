@@ -63,10 +63,6 @@ name = 'github'
 url = 'https://github.com/C6r1t3'
 
 [[params.socialIcons]]
-name = 'linkedin'
-url = 'https://www.linkedin.com/in/canhsieubanh/'
-
-[[params.socialIcons]]
 name = 'discord'
 url = 'https://discord.com/users/1162725668853923900'
 

@@ -481,6 +481,71 @@ a:hover {
     margin-top: 1.25rem;
 }
 
+.pgp-key-card {
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+}
+
+.pgp-key-label {
+    color: var(--secondary);
+    font-family: monospace;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    margin-bottom: .55rem;
+}
+
+.pgp-key-fingerprint {
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    color: var(--primary);
+    display: block;
+    font-family: monospace;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    padding: .75rem;
+}
+
+.pgp-key-id {
+    color: var(--secondary);
+    font-family: monospace;
+    margin: .75rem 0;
+}
+
+.pgp-key-actions {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+}
+
+.pgp-copy-button,
+.pgp-download-link {
+    font-family: monospace;
+}
+
+.pgp-copy-button {
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    color: var(--primary);
+    cursor: pointer;
+    padding: .5rem .75rem;
+}
+
+.pgp-copy-button.is-copied {
+    border-color: #198754;
+    color: #198754;
+}
+
+.pgp-download-link {
+    color: var(--primary);
+}
+
 .about-social-links a {
     align-items: center;
     border: 1px solid var(--border);
